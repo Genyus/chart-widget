@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "month": "Oct",
+      "China": 950.45,
+      "UE": 620.30,
+      "USA": 780.15,
+      "Canada": 412.80,
+      "Other": 224.50
+    },
+    {
+      "month": "Nov",
+      "China": 620.25,
+      "UE": 380.40,
+      "USA": 445.30,
+      "Canada": 215.14,
+      "Other": 104.00
+    },
+    {
+      "month": "Dec",
+      "China": 1320.80,
+      "UE": 890.75,
+      "USA": 980.40,
+      "Canada": 520.35,
+      "Other": 293.35
+    }
+  ],
+  "metadata": {
+    "currency": "USD",
+    "lastUpdated": "2025-08-20T12:00:00Z",
+    "regions": ["China", "UE", "USA", "Canada", "Other"]
+  }
+}
